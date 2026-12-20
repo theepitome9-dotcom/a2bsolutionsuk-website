@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# Legacy mobile-app legal pages remain reachable for store listings,
+# but they should not be indexed as A2B Solutions painting pages.
+Disallow: /glossyq-privacy
+Disallow: /glossyq-privacy.html
+Disallow: /glossyq-terms
+Disallow: /glossyq-terms.html
+Disallow: /glossyq-privacy-choices
+Disallow: /glossyq-privacy-choices.html
+Disallow: /glossy-privacy
+Disallow: /glossy-privacy.html
+Disallow: /glossy-terms
+Disallow: /glossy-terms.html
+Disallow: /glossy-support
+Disallow: /glossy-support.html
+Disallow: /support
+Disallow: /support.html
+
+Sitemap: https://www.a2bsolution.org/sitemap.xml

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+        <meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support | Glossy by A2Bsolutions Ltd</title>
+    <meta name="description" content="Get support for the Glossy app by A2Bsolutions Ltd. Contact us via email, phone, or WhatsApp and we'll get back to you quickly.">
+    <link rel="canonical" href="https://www.a2bsolution.org/glossy-support" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; color: #1a1a1a; line-height: 1.7; background: #ffffff; }
+        .header { background: #1E3A5F; padding: 20px 24px; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .header-content { max-width: 800px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .logo-section { display: flex; align-items: center; gap: 12px; }
+        .logo-icon { width: 40px; height: 40px; background: rgba(255,255,255,0.15); border-radius: 10px; display: flex; align-items: center; justify-content: center; }
+        .company-name { color: #ffffff; font-size: 1.25rem; font-weight: 700; }
+        .header-link { color: rgba(255,255,255,0.9); text-decoration: none; font-size: 0.9rem; padding: 8px 16px; border-radius: 8px; background: rgba(255,255,255,0.1); transition: background 0.2s; }
+        .header-link:hover { background: rgba(255,255,255,0.2); }
+        .container { max-width: 800px; margin: 0 auto; padding: 48px 24px 80px; }
+        .page-header { margin-bottom: 40px; }
+        .page-header h1 { font-size: 2.25rem; color: #1E3A5F; margin-bottom: 8px; letter-spacing: -0.5px; }
+        .page-header p { color: #6B7280; font-size: 1.05rem; margin-top: 12px; }
+        .intro-box { background: #F8FAFC; border-radius: 12px; padding: 24px; margin-bottom: 40px; border-left: 4px solid #1E3A5F; }
+        .intro-box p { color: #374151; font-size: 1rem; }
+
+        /* Contact Cards */
+        .contact-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-bottom: 48px; }
+        .contact-card { background: #F8FAFC; border-radius: 16px; padding: 28px 24px; border: 1px solid #E5E7EB; text-align: center; transition: all 0.2s; text-decoration: none; color: inherit; display: block; }
+        .contact-card:hover { border-color: #1E3A5F; box-shadow: 0 4px 20px rgba(30,58,95,0.1); transform: translateY(-2px); }
+        .card-icon { width: 52px; height: 52px; border-radius: 14px; background: #1E3A5F; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; }
+        .contact-card h3 { font-size: 1rem; font-weight: 600; color: #111827; margin-bottom: 6px; }
+        .contact-card p { font-size: 0.9rem; color: #6B7280; margin-bottom: 12px; }
+        .contact-card .card-action { font-size: 0.875rem; color: #1E3A5F; font-weight: 600; }
+
+        /* Response Time Banner */
+        .response-banner { background: linear-gradient(135deg, #1E3A5F 0%, #2d5a8a 100%); border-radius: 16px; padding: 32px; margin-bottom: 48px; color: #fff; display: flex; align-items: center; gap: 24px; }
+        .response-banner .icon-wrap { width: 56px; height: 56px; background: rgba(255,255,255,0.15); border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .response-banner h3 { font-size: 1.125rem; font-weight: 700; margin-bottom: 4px; }
+        .response-banner p { color: rgba(255,255,255,0.85); font-size: 0.9rem; }
+
+        /* FAQ Section */
+        .section { margin-bottom: 32px; }
+        .section h2 { font-size: 1.125rem; color: #1E3A5F; margin-bottom: 12px; font-weight: 600; }
+        .section p { color: #4B5563; margin-bottom: 12px; }
+        .section ul { list-style: none; padding-left: 0; }
+        .section ul li { color: #4B5563; padding-left: 24px; position: relative; margin-bottom: 8px; }
+        .section ul li::before { content: "•"; color: #1E3A5F; font-weight: bold; position: absolute; left: 8px; }
+        .section-title { font-size: 1.5rem; color: #1E3A5F; font-weight: 700; margin-bottom: 8px; }
+        .section-subtitle { color: #6B7280; margin-bottom: 32px; }
+        .faq-list { margin-bottom: 48px; }
+        .faq-item { border-bottom: 1px solid #E5E7EB; padding: 20px 0; }
+        .faq-item:last-child { border-bottom: none; }
+        .faq-question { font-size: 1rem; font-weight: 600; color: #111827; margin-bottom: 10px; display: flex; align-items: flex-start; gap: 12px; }
+        .faq-question span.q-badge { background: #1E3A5F; color: #fff; font-size: 0.75rem; font-weight: 700; padding: 2px 8px; border-radius: 6px; flex-shrink: 0; margin-top: 2px; }
+        .faq-answer { color: #4B5563; font-size: 0.95rem; padding-left: 36px; }
+
+        /* Contact Section */
+        .contact-section { background: #1E3A5F; border-radius: 16px; padding: 32px; margin-top: 48px; color: #ffffff; }
+        .contact-section h2 { color: #ffffff; margin-bottom: 16px; }
+        .contact-section p { color: rgba(255,255,255,0.9); margin-bottom: 24px; }
+        .btn-group { display: flex; flex-wrap: wrap; gap: 12px; }
+        .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: all 0.2s; }
+        .btn-white { background: #ffffff; color: #1E3A5F; }
+        .btn-white:hover { background: #f0f4f8; transform: translateY(-1px); }
+        .btn-outline { background: transparent; color: #ffffff; border: 2px solid rgba(255,255,255,0.5); }
+        .btn-outline:hover { background: rgba(255,255,255,0.1); transform: translateY(-1px); }
+        .btn-whatsapp { background: #25D366; color: #ffffff; }
+        .btn-whatsapp:hover { background: #20b858; transform: translateY(-1px); }
+
+        .footer { background: #0f1f30; color: rgba(255,255,255,0.7); padding: 32px 24px; text-align: center; }
+        .footer-content { max-width: 800px; margin: 0 auto; }
+        .footer-links { margin-bottom: 16px; }
+        .footer-links a { color: rgba(255,255,255,0.7); text-decoration: none; margin: 0 16px; font-size: 0.9rem; }
+        .footer-links a:hover { color: #ffffff; }
+        .footer p { font-size: 0.85rem; }
+        @media (max-width: 768px) {
+            .page-header h1 { font-size: 1.75rem; }
+            .header-link { display: none; }
+            .response-banner { flex-direction: column; gap: 16px; text-align: center; }
+            .btn-group { flex-direction: column; }
+            .btn { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo-section">
+                <div class="logo-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <span class="company-name">Glossy</span>
+            </div>
+            <a href="https://www.a2bsolution.org/glossyq-privacy" class="header-link">Privacy Policy</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h1>Support Centre</h1>
+            <p>We're here to help. Get in touch with us via email, phone, or WhatsApp and we'll get back to you as quickly as possible.</p>
+        </div>
+
+        <div class="intro-box">
+            <p>A2Bsolutions Ltd is committed to providing excellent support for all Glossy app users. Whether you have a technical issue, billing question, or general enquiry — our team is ready to help.</p>
+        </div>
+
+        <!-- Response Time Banner -->
+        <div class="response-banner">
+            <div class="icon-wrap">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+                <h3>We aim to respond within 24 hours</h3>
+                <p>Our support team is available Monday – Friday, 8am – 6pm, and Saturday, 9am – 4pm (GMT).</p>
+            </div>
+        </div>
+
+        <!-- Contact Cards -->
+        <div class="contact-cards">
+            <a href="mailto:info@a2bsolution.org?subject=Glossy%20App%20Support%20Request" class="contact-card">
+                <div class="card-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <h3>Email Us</h3>
+                <p>Send us a message and we'll reply shortly.</p>
+                <span class="card-action">info@a2bsolution.org</span>
+            </a>
+            <a href="tel:07403289118" class="contact-card">
+                <div class="card-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.13 1.27 2 2 0 012.1 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                </div>
+                <h3>Call Us</h3>
+                <p>Speak to someone on our team directly.</p>
+                <span class="card-action">07403 289118</span>
+            </a>
+            <a href="https://wa.me/447403289118?text=Hi%2C%20I%20need%20support%20with%20the%20Glossy%20app" class="contact-card" target="_blank" rel="noopener noreferrer">
+                <div class="card-icon" style="background: #25D366;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </div>
+                <h3>WhatsApp</h3>
+                <p>Chat with us instantly on WhatsApp.</p>
+                <span class="card-action">Message us now</span>
+            </a>
+        </div>
+
+        <!-- FAQ Section -->
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Quick answers to common questions about the Glossy app and our services.</p>
+
+        <div class="faq-list">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span class="q-badge">Q</span>
+                    How do I request a quote through the Glossy app?
+                </div>
+                <p class="faq-answer">Open the app, tap "Get a Quote", fill in the details about your project (room size, type of work, and any notes), then submit. You'll receive a response from our team within 24 hours.</p>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span class="q-badge">Q</span>
+                    How do I delete my account?
+                </div>
+                <p class="faq-answer">To request account deletion, please email us at <a href="mailto:info@a2bsolution.org" style="color:#1E3A5F;">info@a2bsolution.org</a> with the subject line "Delete My Account". We will process your request within 48 hours and permanently remove all your data in accordance with our Privacy Policy.</p>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span class="q-badge">Q</span>
+                    What areas do you cover?
+                </div>
+                <p class="faq-answer">We cover Central London, North London, South London, East London, West London, and surrounding areas. Contact us to confirm availability in your specific location.</p>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span class="q-badge">Q</span>
+                    How do I manage or cancel my subscription?
+                </div>
+                <p class="faq-answer">Subscriptions are managed through the Apple App Store. Go to Settings &rarr; Your Name &rarr; Subscriptions on your iPhone to manage or cancel your Glossy subscription at any time.</p>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span class="q-badge">Q</span>
+                    I'm having a technical issue with the app — what should I do?
+                </div>
+                <p class="faq-answer">First, try closing and reopening the app, or check for an update in the App Store. If the issue persists, contact us at <a href="mailto:info@a2bsolution.org" style="color:#1E3A5F;">info@a2bsolution.org</a> with a description of the problem and your device type, and we'll investigate right away.</p>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span class="q-badge">Q</span>
+                    Where can I find your Privacy Policy and Terms of Service?
+                </div>
+                <p class="faq-answer">You can read our <a href="https://www.a2bsolution.org/glossyq-privacy" style="color:#1E3A5F;">Privacy Policy</a> and <a href="https://www.a2bsolution.org/glossyq-terms" style="color:#1E3A5F;">Terms of Service</a> on our website.</p>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span class="q-badge">Q</span>
+                    How do I export or access my personal data?
+                </div>
+                <p class="faq-answer">Under UK GDPR, you have the right to request a copy of your personal data. Email us at <a href="mailto:info@a2bsolution.org" style="color:#1E3A5F;">info@a2bsolution.org</a> with the subject "Data Export Request" and we will provide your data within 30 days.</p>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="contact-section">
+            <h2>Still need help?</h2>
+            <p>Our team is ready to assist you with anything not covered above. Reach out and we'll get back to you as soon as possible.</p>
+            <div class="btn-group">
+                <a href="mailto:info@a2bsolution.org?subject=Glossy%20App%20Support%20Request" class="btn btn-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    Email Support
+                </a>
+                <a href="tel:07403289118" class="btn btn-outline">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.13 1.27 2 2 0 012.1 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                    07403 289118
+                </a>
+                <a href="https://wa.me/447403289118?text=Hi%2C%20I%20need%20support%20with%20the%20Glossy%20app" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    WhatsApp
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="https://www.a2bsolution.org/glossyq-privacy">Privacy Policy</a>
+                <a href="https://www.a2bsolution.org/glossyq-terms">Terms of Service</a>
+                <a href="https://www.a2bsolution.org/glossyq-privacy-choices">Privacy Choices</a>
+                <a href="https://www.a2bsolution.org/glossy-support">Support</a>
+            </div>
+            <p>&copy; 2026 A2BSOLUTIONSUK LIMITED. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
