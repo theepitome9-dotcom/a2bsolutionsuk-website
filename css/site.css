@@ -331,6 +331,131 @@ h3 {
   font-size: 0.95rem;
 }
 
+.bark-badge {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin-top: 22px;
+  padding: 12px 14px;
+  max-width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--white);
+  text-decoration: none;
+}
+
+.bark-badge:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.bark-score {
+  font-weight: 700;
+  color: #d7c4a3;
+}
+
+.bark-chip {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.bark-trust-bar {
+  background: var(--white);
+  border-bottom: 1px solid var(--line);
+}
+
+.bark-trust-bar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding: 16px 0;
+}
+
+.bark-trust-bar p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.bark-trust-bar strong {
+  color: var(--navy);
+}
+
+.bark-highlight {
+  margin-top: 18px;
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.bark-highlight blockquote {
+  margin: 0;
+}
+
+.bark-highlight p {
+  margin: 0 0 10px;
+  color: var(--ink);
+}
+
+.bark-highlight footer {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.bark-highlight footer strong {
+  color: var(--navy);
+}
+
+.bark-trust-bar .bark-highlight:last-child {
+  margin-bottom: 18px;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.review-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.section-white .review-card {
+  background: var(--paper);
+}
+
+.review-card blockquote {
+  margin: 0;
+}
+
+.review-card blockquote p {
+  margin: 0;
+  color: var(--ink);
+}
+
+.review-meta {
+  margin-top: auto;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.review-meta strong {
+  display: block;
+  color: var(--navy);
+  font-size: 1.02rem;
+}
+
+.reviews-cta {
+  margin-top: 28px;
+}
+
 .section {
   padding: 72px 0;
 }
@@ -699,8 +824,13 @@ h3 {
   .trust-grid,
   .area-grid,
   .footer-grid,
-  .form-grid {
+  .form-grid,
+  .review-grid {
     grid-template-columns: 1fr;
+  }
+
+  .bark-trust-bar-inner {
+    align-items: flex-start;
   }
 
   .trust-item {
@@ -780,5 +910,9 @@ h3 {
 
   .brand-text span {
     display: none;
+  }
+
+  .bark-badge {
+    display: flex;
   }
 }
