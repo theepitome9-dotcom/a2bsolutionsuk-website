@@ -1,4 +1,7 @@
-/glossyq-privacy.html /glossyq-privacy.html 200
-/glossyq-terms.html /glossyq-terms.html 200
-/glossyq-privacy-choices.html /glossyq-privacy-choices.html 200
-/* /index.html 200
+# Cloudflare Pages serves matching HTML files and directory indexes automatically.
+# Do not add a catch-all rewrite to index.html.
+# Unknown paths must return 404.html with HTTP 404.
+
+# Keep legacy Glossy support URLs reachable for existing app-store listings.
+/glossy-support /glossy-support.html 200
+/support /support.html 200

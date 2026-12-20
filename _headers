@@ -1,0 +1,35 @@
+/glossyq-privacy
+  X-Robots-Tag: noindex, nofollow
+/glossyq-privacy.html
+  X-Robots-Tag: noindex, nofollow
+/glossyq-terms
+  X-Robots-Tag: noindex, nofollow
+/glossyq-terms.html
+  X-Robots-Tag: noindex, nofollow
+/glossyq-privacy-choices
+  X-Robots-Tag: noindex, nofollow
+/glossyq-privacy-choices.html
+  X-Robots-Tag: noindex, nofollow
+/glossy-privacy
+  X-Robots-Tag: noindex, nofollow
+/glossy-privacy.html
+  X-Robots-Tag: noindex, nofollow
+/glossy-terms
+  X-Robots-Tag: noindex, nofollow
+/glossy-terms.html
+  X-Robots-Tag: noindex, nofollow
+/glossy-support
+  X-Robots-Tag: noindex, nofollow
+/glossy-support.html
+  X-Robots-Tag: noindex, nofollow
+/support
+  X-Robots-Tag: noindex, nofollow
+/support.html
+  X-Robots-Tag: noindex, nofollow
+
+/css/*
+  Cache-Control: public, max-age=86400
+/js/*
+  Cache-Control: public, max-age=86400
+/img/*
+  Cache-Control: public, max-age=604800
