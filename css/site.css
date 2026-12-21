@@ -538,6 +538,18 @@ h3 {
   text-decoration: underline;
 }
 
+.card-compact {
+  padding: 20px 22px;
+}
+
+.card-compact h3 {
+  font-size: 1.18rem;
+}
+
+.card-compact p {
+  margin-bottom: 12px;
+}
+
 .process {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -746,6 +758,14 @@ h3 {
 
 .prose ul {
   padding-left: 1.2em;
+}
+
+.prose-wide {
+  max-width: none;
+}
+
+.section-follow {
+  margin-top: 28px;
 }
 
 .area-grid {
